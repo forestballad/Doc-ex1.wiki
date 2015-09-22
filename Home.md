@@ -1,2 +1,7 @@
-Welcome to the Doc-ex1 wiki!
-This is a exercise done in class.
+create a directory called Test
+navigate into it 
+generate a hex dump of the picture
+
+* Yes
+* Yes
+* C++
